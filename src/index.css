@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --fpt-orange: #F27024;
+    --fpt-orange-hover: #e05f15;
+    --fpt-orange-light: #FFF7ED;
+  }
+
+  body {
+    font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F8FAFC;
+    color: #1E293B;
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', 'Be Vietnam Pro', sans-serif;
+  }
+}
+
+.text-fpt {
+  color: #F27024;
+}
+
+.bg-fpt {
+  background-color: #F27024;
+}
+
+.bg-fpt:hover {
+  background-color: #e05f15;
+}
+
+.border-fpt {
+  border-color: #F27024;
+}
+
+.shadow-fpt {
+  box-shadow: 0 10px 25px -5px rgba(242, 112, 36, 0.25), 0 8px 10px -6px rgba(242, 112, 36, 0.2);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2.5s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F27024;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "FPT School - Phòng Chống Bạo Lực Học Đường",
+  "description": "WebApp giáo dục tương tác phòng chống bạo lực học đường dành cho học sinh THCS khối 6-9 với game tình huống, nhận diện hành vi, quiz nhanh, bảng xếp hạng và dashboard giáo viên theo phong cách FPT Education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
